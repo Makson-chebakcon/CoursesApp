@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AuthTitleText">Вход</string>
+    <string name="AuthEmailBlockTitleText">Email</string>
+    <string name="AuthPasswordBlockTitleText">Пароль</string>
+    <string name="AuthRepeatPasswordBlockTitleText">Email</string>
+    <string name="AuthErrorEditText">Неверно веденные данные</string>
+
+    <string name="AuthEmailLableEditText">example@gmail.com</string>
+    <string name="AuthPasswordLableEditText">Введите пароль</string>
+    <string name="AuthRepeatPasswordLableEditText">Введите пароль ещё раз</string>
+
+    <string name="AuthButton">Вход</string>
+
+    <string name="AuthGoToRegistrationStartText">Нету аккаунта? </string>
+    <string name="AuthGoToRegistrationFinishText">Регитрация</string>
+
+    <string name="AuthFinishText">Забыл пароль</string>
+</resources>

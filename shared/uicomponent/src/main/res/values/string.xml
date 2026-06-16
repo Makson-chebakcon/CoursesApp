@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="EditTextEmailPassword">Введите пароль</string>
+    <string name="EditTextEmailLable">example@gmail.com</string>
+    <string name="ItemRub">₽</string>
+    <string name="TextMoreeButtonCard">Подробнее</string>
+
+    <string name="MainButtonTextNavigationBar">Главная</string>
+    <string name="FavoriteButtonTextNavigationBar">Избранное</string>
+    <string name="ProfileButtonTextNavigationBar">Аккаунт</string>
+
+    <string name="SearchTextLable">Search courses...</string>
+    <string name="SearchFilterTextStatus">По дате добавления</string>
+
+</resources>
